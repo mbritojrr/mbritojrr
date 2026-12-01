@@ -15,7 +15,7 @@ I work in supply-chain operations, IT procurement, and IT asset lifecycle manage
 
 - **Controls:** a kill switch, an independent verifier, and a person still holding the approval gates.
 - **Verification:** a deterministic, independent verifier scores results against the database. The agent does not grade itself.
-- **Lab result:** in later lab rounds, the verifier recorded 59 of 64 standard jobs as passes (92%).
+- **Lab result:** Latest scored run: 64 of 64 purchase-to-pay jobs passed (63 on fixed scripts, 1 finished by the AI agent).
 - **Status:** personal research in an isolated lab with synthetic data. Not a live public demo and not a client deployment.
 
 My repositories are currently private while this work stays in the lab. I will publish only what I am ready to stand behind.
