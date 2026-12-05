@@ -16,7 +16,6 @@ IT Asset & Procurement Specialist on SAP Business ByDesign, with about 11 years 
 
 - Supported rapid portfolio growth with a leaner team by building AI-enabled workflows that cut manual hours and shortened SLA turnaround.
 - Lead IT asset and procurement work on SAP ByD (purchasing, inventory, asset lifecycle) with auditable notes and human approval gates.
-- Continue hands-on SAP ByD rollout and upgrade work.
 - Run RFP/RFQ, strategic sourcing, supplier evaluation, pricing negotiations, and TCO analysis; support month-end close.
 
 ### IT Procurement Coordinator — United States (June 2023–March 2026)
