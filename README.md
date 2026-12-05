@@ -17,7 +17,7 @@ IT Asset & Procurement Specialist on SAP Business ByDesign, with about 11 years 
 
 - End-to-end ERP workflows on SAP Business ByDesign for IT procurement and asset lifecycle: tickets, purchase orders, receiving, vendor orders, RMAs, return logistics, and disposal, with auditable notes and human approval gates.
 
-### Logistics Specialist Sergeant (supply) — Brazilian Air Force (July 2012–May 2023, about 11 years)
+### Logistics Specialist Sergeant, Supply Chain — Brazilian Air Force (July 2012–May 2023, about 11 years)
 
 - Purchasing, public bids and government tenders, warehousing and inventory control, demand planning, receiving and distribution, budget execution in SIAFI, and disposal, on the Oracle-based SILOMS system.
 
