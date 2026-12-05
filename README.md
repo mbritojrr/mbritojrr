@@ -10,10 +10,14 @@ IT Asset & Procurement Specialist on SAP Business ByDesign, with about 11 years 
 
 ## Work
 
-### IT Asset & Procurement Specialist — United States (March 2026–present)
-### IT Procurement Coordinator — United States (June 2023–March 2026)
-
 3+ years in US IT procurement and asset management, since June 2023.
+
+### IT Asset & Procurement Specialist — United States (March 2026–present)
+
+- Vendor management for IT procurement: supplier evaluation, pricing negotiations, and SLA negotiation.
+- RFP/RFQ and strategic sourcing, with TCO analysis and month-end close support.
+
+### IT Procurement Coordinator — United States (June 2023–March 2026)
 
 - End-to-end ERP workflows on SAP Business ByDesign for IT procurement and asset lifecycle: tickets, purchase orders, receiving, vendor orders, RMAs, return logistics, and disposal, with auditable notes and human approval gates.
 
