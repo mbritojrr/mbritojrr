@@ -14,22 +14,30 @@ IT Asset & Procurement Specialist on SAP Business ByDesign, with about 11 years 
 
 ### IT Asset & Procurement Specialist — United States (March 2026–present)
 
-- Vendor management for IT procurement: supplier evaluation, pricing negotiations, and SLA negotiation.
-- RFP/RFQ and strategic sourcing, with TCO analysis and month-end close support.
+- Supported rapid portfolio growth with a leaner team by building AI-enabled workflows that cut manual hours and shortened SLA turnaround.
+- Lead IT asset and procurement work on SAP ByD (purchasing, inventory, asset lifecycle) with auditable notes and human approval gates.
+- Continue hands-on SAP ByD rollout and upgrade work.
+- Run RFP/RFQ, strategic sourcing, supplier evaluation, pricing negotiations, and TCO analysis; support month-end close.
 
 ### IT Procurement Coordinator — United States (June 2023–March 2026)
 
-- End-to-end ERP workflows on SAP Business ByDesign for IT procurement and asset lifecycle: tickets, purchase orders, receiving, vendor orders, RMAs, return logistics, and disposal, with auditable notes and human approval gates.
+- Coordinated end-to-end IT procurement and ERP operations on SAP ByD, including asset lifecycle and stock controls.
+- Performed hands-on ERP rollout and upgrade work on SAP ByD: requirements, process mapping, system configuration, data migration, testing and UAT, training, go-live support, and integrations.
+- Led reporting and process-improvement work; implemented standardized SOPs and automated procurement tasks; coordinated equipment onboarding and offboarding, warranty and inspection triage, asset decommissioning, and telecom activations.
+- Tracked workflows in Jira, Jira Service Management, and Confluence and supported data accuracy across departments. Delivered cost reductions through contract renegotiations and optimized shipping strategies.
 
 ### Logistics Specialist Sergeant, Supply Chain — Brazilian Air Force (July 2012–May 2023, about 11 years)
 
-- Purchasing, public bids and government tenders, warehousing and inventory control, demand planning, receiving and distribution, budget execution in SIAFI, and disposal, on the Oracle-based SILOMS system.
+- Ran purchasing, public bids and government tenders, warehousing and inventory control, demand planning and replenishment, receiving, inspection and distribution, and HAZMAT compliance. Analyzed lot-controlled items and requested disposal; supervised inventories and guided personnel.
+- Operated SILOMS (supply, transportation, and financial modules; later Oracle Cloud) to reconcile inventory and generate procurement reports. Executed budget and financial activity in SIAFI; used the LibreOffice suite and Excel.
+- In the SILOMS Transportation module, verified received cargo and completed transport documents (cargo manifests, airway bills, air dispatch notes, delivery guides, and material movement guides); tracked air and ground cargo between FAB units; managed vehicle fleet records, availability, inspections, maintenance work orders (SISTRAN, later absorbed into SILOMS), and fuel quotas and accountability.
+- Led a 40-day on-site mission at Embraer in São Paulo, representing an Air Force central aircraft materiel depot. Ran the full equipment cycle in the supply and maintenance systems: received items into supply, opened external repair work orders with the contractor, logged labor hours as the maintenance operator, and returned items to supply. Shipped them directly from Embraer to air bases across Brazil, cutting the usual Embraer-to-depot-to-base route and reducing shipping cost and lead time.
 
 **Certifications:** Contract Management and Oversight; Transportation Management; Technical English.
 
 ## Tools
 
-- **Work:** SAP Business ByDesign, IT Glue, Jira / Jira Service Management / Confluence / Atlassian Rovo, Power BI, Power Automate, Microsoft 365, Outlook, Cisco Meraki, Ubiquiti UniFi, PDQ, Bitwarden
+- **Work:** SAP Business ByDesign, IT Glue, Jira / Jira Service Management / Confluence / Atlassian Rovo, SharePoint, Teams, Outlook, Microsoft 365, Power Automate, Power BI, Excel, ServiceNow, DocuSign, Smartsheet, Cisco Meraki, Ubiquiti UniFi, Intune, Entra (Azure AD), PDQ, Bitwarden, SQL
 - **AI:** ChatGPT and the OpenAI API, Claude and Claude Code, Microsoft Copilot, Gemini, Llama, Grok, Cursor, GitHub Copilot, Perplexity, and local models through Ollama/Qwen
 - **Lab:** Python, PowerShell, bash, git/GitHub, Docker, Playwright
 
